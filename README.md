@@ -1,38 +1,49 @@
-# Cryptocurrency Analysis 
+# Cryptocurrency Market Analysis with Tableau and D3.js
 
-### Name: Shwetarani Shwetarani 
-### SJSU ID: 015277964
-### Topic: "Cryptocurrency Analysis using Visualization"
+![Tableau](https://img.shields.io/badge/Tableau-E97627?logo=tableau&logoColor=white) ![D3.js](https://img.shields.io/badge/D3.js-F9A03C?logo=d3dotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white)
 
-### Objective
-Objective of this project is to analyze cryptocurrencies using visualization techniques. This application introduces the user to the cryptocurrency dataset. It tries to identify the various parameters of cryptocurrencies and provide a way to visualize those parameters to understand the behaviour of the cryptocurrencies in the current and the past market. This inturn provides some amount of guidance for the users to make informed decisions while investing in Cryptocurrencies. To analyze Cryptocurrency data, in this project I am using Tableau desktop [6] and D3.js [7] as visualization tools. I am planning to create some Stories [9] and Dashboards [8] in Tableau to analyze both historical and current crypto data.
+A data visualization project that analyzes the cryptocurrency market, past and present, using **Tableau dashboards and stories** and a custom **D3.js** dashboard. The goal is to make market behavior easy to understand so that users can make better-informed decisions about crypto assets.
 
+Built as an individual project for a data visualization course at San José State University.
 
-Using these visualization techniques, I will attempt the following questions: 
-1) Visualize Cryptocurrency data based on market parameters
-2) Identify Dominant cryptocurrencies in the current and past market
-3) Trend Analysis of different Cryptocurrencies over the years
-4) Global Crypto adoption
-5) Visualization Summary and Conclusion
+## Questions explored
 
+1. How do cryptocurrencies compare on key market parameters (price, market cap, volume, supply)?
+2. Which coins dominate the market today, and which dominated in the past?
+3. How have prices and market share of major coins trended over the years?
+4. How does crypto adoption vary across countries?
 
-### Project Deliverables:
+## Approach
 
-Presentation: Crypto_ppt.pdf 
-Final report: Crypto_Report.pdf 
-Tableau Dashboard Visualization: Crypto_Final.twb 
-D3 code: Crypto-D3 (d3.html,style.css, script.js, dataset, and D3_Crypto.pdf {all screenshots of D3 dashboard})
-Datasets: Combined_csv, Global_Crypto_Adoption.scv, and History_Crypto.csv
+| Step | Details |
+|---|---|
+| Data collection | Historical price data (Kaggle), current market data (CoinMarketCap), global adoption data (Triple-A) |
+| Data preparation | Cleaned and combined multiple CSV/Excel sources into analysis-ready tables (`combined_csv.csv`, `History_Crypto.csv`) |
+| Tableau | Interactive dashboards and stories on market parameters, dominance, trends and global adoption |
+| D3.js | Custom web dashboard (HTML, CSS, JavaScript) built on current portfolio and market data |
 
-### References
-https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory
-https://coinmarketcap.com/
-https://triple-a.io/crypto-ownership/
-https://www.nerdwallet.com/article/investing/cryptocurrency-7-things-to-know
-https://lessonsfinancial.com/2020/04/01/edu-campaign-five-candlestick-patterns-for-day-trading/?gclid=Cj0KCQiA2NaNBhDvARIsAEw55hjVCjdpJmnxKDua2jBWzqd5rB2n3og-uGd0tI8cJMim5lLCQ2g83zQaAqhIEALw_wcB
-https://www.tableau.com/products/desktop
-https://d3js.org/
-https://rigorousthemes.com/blog/15-best-tableau-dashboard-examples/
-https://help.tableau.com/current/pro/desktop/en-us/story_create.htm
-https://bensullins.com/how-to-integrate-d3-tableau/
+## Deliverables
 
+| File | Description |
+|---|---|
+| [`Crypto_Final.twb`](Crypto_Final.twb) | Tableau workbook with dashboards and stories |
+| [`crypto-D3/`](crypto-D3) | D3.js dashboard: `d3.html`, `script.js`, `style.css` and data |
+| [`crypto-D3/D3_Crypto.pdf`](crypto-D3/D3_Crypto.pdf) | Screenshots of the D3 dashboard |
+| [`Crypto_Report.pdf`](Crypto_Report.pdf) | Final report |
+| [`Crypto_ppt.pdf`](Crypto_ppt.pdf) | Presentation |
+| [`Data sets/`](<Data sets>) | Source and combined datasets |
+
+## How to view
+
+- **Tableau:** open `Crypto_Final.twb` in Tableau Desktop or Tableau Public (point it at the files in `Data sets/` if prompted).
+- **D3 dashboard:** serve the `crypto-D3` folder locally (for example `python -m http.server`) and open `d3.html`.
+
+## Skills demonstrated
+
+Data visualization · dashboard design · Tableau (dashboards, stories) · D3.js · data cleaning and integration · trend analysis
+
+## Data sources
+
+- [Cryptocurrency price history (Kaggle)](https://www.kaggle.com/sudalairajkumar/cryptocurrencypricehistory)
+- [CoinMarketCap](https://coinmarketcap.com/)
+- [Triple-A: global crypto ownership](https://triple-a.io/crypto-ownership/)
